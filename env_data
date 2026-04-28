@@ -1,0 +1,36 @@
+# ----------------------------------------------------
+# OAUTH2 / JWT
+# ----------------------------------------------------
+JWT_SECRET=isxtj7Ez9VtK5s8+/jWnbGUAzo+/LaHlz8Py+7gT07bwtMSV3yfKDkNvDnfKoevA
+
+# ----------------------------------------------------
+# Cấu hình CƠ SỞ DỮ LIỆU (POSTGRESQL)
+# ----------------------------------------------------
+POSTGRES_USER=app_user
+POSTGRES_PASSWORD=123456
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=postgres
+
+# ----------------------------------------------------
+# REDIS
+# ----------------------------------------------------
+REDIS_HOST=elearn_redis
+REDIS_PORT=6379
+REDIS_PASSWORD=12345
+
+# ----------------------------------------------------
+# EUREKA CONFIG
+# ----------------------------------------------------
+EUREKA_CLIENT_SERVICE_URL_DEFAULTZONE=http://eureka-server:8761/eureka/
+
+# ----------------------------------------------------
+# EMAIL SENDER
+# ----------------------------------------------------
+EMAIL_USERNAME=heulwentech@gmail.com
+EMAIL_PASSWORD=rlmr unqo famc fhnu
+
+# ----------------------------------------------------
+# FRONTEND
+# ----------------------------------------------------
+NEXT_PUBLIC_API_URL=http://localhost:8080/api
